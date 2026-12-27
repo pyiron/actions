@@ -141,7 +141,7 @@ on:
       runner:
         type: string
         description: 'The main runner to use everywhere'
-        default: 'ubuntu-22.04'
+        default: 'ubuntu-24.04'
         required: false
       runner-alt1:
         type: string
@@ -156,22 +156,22 @@ on:
       python-version:
         type: string
         description: 'The main version of python to test on, used across all three OS for tests and in other steps'
-        default: '3.12'
+        default: '3.13'
         required: false
       python-version-alt1:
         type: string
         description: 'An alternate  version of python to run unit tests on, used only on the main runner. Set to the string exclude to skip'
-        default: '3.11'
+        default: '3.12'
         required: false
       python-version-alt2:
         type: string
         description: 'An alternate  version of python to run unit tests on, used only on the main runner. Set to the string exclude to skip'
-        default: '3.10'
+        default: '3.11'
         required: false
       python-version-alt3:
         type: string
         description: 'An alternate  version of python to run unit tests on, used only on the main runner. Set to the string exclude to skip'
-        default: '3.9'
+        default: '3.14'
         required: false
       unit-test-dir:
         type: string
@@ -200,7 +200,7 @@ on:
       alternate-tests-python-version:
         type: string
         description: 'Version of python to use with the alternate tests'
-        default: '3.12'
+        default: '3.13'
         required: false
       alternate-tests-dir:
         type: string
