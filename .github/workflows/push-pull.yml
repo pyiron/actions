@@ -81,7 +81,7 @@ on:
       mypy-env-files:
         type: string
         description: 'Paths to an arbitrary number of (space-separated) conda environment yaml files.'
-        default: ''
+        default: .ci_support/environment.yml
         required: false
       docs-env-files:
         type: string
